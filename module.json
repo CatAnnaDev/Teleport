@@ -6,7 +6,7 @@
     "options": {
         "reloadable": false
     },
-    "servers": ["https://raw.githubusercontent.com/PsykoDev/Teleport/master/"],
-    "supportUrl": "https://github.com/PsykoDev/Teleport/blob/master/README.md",
+    "servers": ["https://raw.githubusercontent.com/CatAnnaDev/Teleport/master/"],
+    "supportUrl": "https://github.com/CatAnnaDev/Teleport/blob/master/README.md",
     "version": "101.2"
 }
